@@ -1,24 +1,25 @@
-**Добро пожаловать в русскую версию документации по модулю Advanced Debugger. **
-Тут будут расписаны основы по использованию модуля Advanced Debugger.
+WIKI in the development.
 
-***
 
-<img width="1492" height="790" alt="Этап 1" src="https://github.com/user-attachments/assets/e0113e16-e877-42f7-b99f-bb86ebfa2a31" />
+## JSON format for "JSON2LINE"
 
-**Начало работы**
+Here you can see format for the files.
 
-Для начала, установи модуль `advdbg` в терминале твоей среды разработки (IDE)
-```bash
-pip install advdbg
-```
 
-Если хочешь, можешь проверить установку:
-```bash
-pip show advdbg
-```
-Если модуль установлен, тебе должно вернуть данные о модуле.
-
-Импортируй в свой код:
-```python
-from advdbg import AdvDBG
+```json
+[
+    {
+        "id": 1,
+        "title": "Awesome App",
+        "message": "Calculated!",
+        "type": "info"
+    },
+    {
+        "id": 2,
+        "title": "Awesome App",
+        "message": "Another Text!",
+        "type": "warn"
+    }
+    { "tip": "You can add more lines in this format." }
+]
 ```
