@@ -1,4 +1,1 @@
-ADVDBG Wiki.
-***
-advdbg
-DARKEY LABS. 2025-2026        
+Knowledge Base for `advdbg`. Darkey Labs 2025-2026.
